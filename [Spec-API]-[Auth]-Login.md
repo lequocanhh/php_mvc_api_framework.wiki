@@ -1,4 +1,4 @@
-# Register user
+# Login user
 
 ## Summary:
 This API is used to register user
@@ -6,7 +6,7 @@ This API is used to register user
 ### **Header :**
 
 ## Endpoint:
-`POST: /api/v1/register`
+`POST: /api/v1/login`
 
 ### Request:
 | params    | type    | required | description |
